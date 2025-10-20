@@ -1,0 +1,5 @@
+{
+  "name": "JobTrack AI",
+  "description": "An intelligent job notifier that tracks the entire lifecycle of a job role from a URL or name. It uses AI to extract and display key details like application deadlines, syllabus, exam dates, and fees in a clear table format.",
+  "requestFramePermissions": []
+}
